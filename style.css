@@ -1,0 +1,338 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Anton', sans-serif;
+}
+
+
+body {
+    background-image: url(images/bg.png);
+    min-height: 100vh;
+    max-width: 100%;
+    overflow-x: hidden;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+
+
+}
+
+.header-img {
+    background: url(images/exuberance.png) center/cover no-repeat;
+    width: 99.5%;
+    height: 100vh;
+    border-radius: 30px;
+    margin: auto;
+    margin-top: 1vh;
+    box-shadow: 0px 10px 20px black;
+}
+
+.header-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 55px;
+    flex-direction: column;
+    padding-bottom: 6.25rem;
+    padding-top: 10rem;
+}
+
+.header-text {
+    background: linear-gradient(90deg, aqua, rgb(192, 0, 182));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 8rem;
+    text-align: center;
+    padding: 50px;
+    animation: coolanimation both;
+    animation-timeline: view(70% 5%);
+}
+
+
+.event-title {
+    background-image: url("images/title card.png");
+    background-size: cover;
+    background-position: center -15.5rem;
+    background-repeat: no-repeat;
+    width: 80%;
+    height: 25vh;
+    border-radius: 30px;
+    animation: coolanimation both;
+    animation-timeline: view(70% 5%);
+
+}
+
+.taboo {
+    width: 21%;
+    height: 27rem;
+    border: 0.5px solid white;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3.3rem;
+    background-clip: padding-box, border-box;
+    animation: coolanimation both;
+    animation-timeline: view(70% 5%);
+    box-shadow: 0 0 20px black;
+    backdrop-filter: blur(2px);
+}
+
+.taboo-1 {
+    width: 21%;
+    height: 27rem;
+    border: 0.5px solid white;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3.3rem;
+    background-clip: padding-box, border-box;
+    animation: coolanimation both;
+    animation-timeline: view(70% 5%);
+    box-shadow: 0 0 20px black;
+    backdrop-filter: blur(2px);
+}
+
+.taboo-pic {
+    background-size: contain;
+    width: 90%;
+    height: 12rem;
+    border-radius: 30px;
+}
+
+.desc {
+    color: white;
+    font-size: 2rem;
+}
+
+.btn1 {
+    width: 8rem;
+    height: 2.5rem;
+    border-radius: 30px;
+    border: none;
+    background: linear-gradient(90deg, aqua, purple);
+
+}
+
+.link {
+    text-decoration: none;
+    font-family: 'Anton', sans-serif;
+    color: white;
+    font-size: 1.2rem;
+    padding: 7px;
+
+}
+
+.day1 {
+    font-size: 3rem;
+    color: white;
+}
+
+.day {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    animation: coolanimation both;
+    animation-timeline: view(70% 5%);
+}
+
+.element1 {
+    color: white;
+    font-size: 2rem;
+}
+
+.segment2 {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+}
+
+.events-sec {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    padding-bottom: 10rem;
+}
+
+.end-text {
+    font-size: 10rem;
+    text-align: left;
+    animation: coolanimation both;
+    animation-timeline: view(70% 5%);
+    color: white;
+    padding-left: 3rem;
+}
+
+.there {
+    background: linear-gradient(90deg, aqua, rgb(192, 0, 182));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: left;
+    font-size: 10rem;
+    padding-bottom: 5rem;
+    padding-left: 3rem;
+    animation: coolanimation both;
+    animation-timeline: view(70% 5%);
+}
+
+.rulebook {
+    width: 21%;
+    height: 27rem;
+    border: 0.5px solid white;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3.3rem;
+    background-clip: padding-box, border-box;
+    animation: coolanimation both;
+    animation-timeline: view(70% 5%);
+    box-shadow: 0 0 20px black;
+    backdrop-filter: blur(2px);
+    margin: auto;
+}
+
+.last-div {
+    padding-bottom: 3rem;
+}
+
+
+
+
+@keyframes coolanimation {
+    from {
+        opacity: 0;
+        transform: translateY(150px) scale(0.3);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+
+/* ================= TABLET ================= */
+
+@media (max-width:1024px) {
+
+    /* keep background fixed */
+    body {
+        background-image: url(images/phoneviewbg.png);
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+    }
+
+    /* portrait header but keep hero feel */
+    .header-img {
+        background: url(images/header-portrait.png) center/cover no-repeat;
+        height: 90vh;
+    }
+
+    /* cards wrap into 2 rows naturally */
+    .segment2 {
+        flex-wrap: wrap;
+    }
+
+    /* maintain proportional card width */
+    .taboo {
+        width: 40%;
+    }
+
+    /* rulebook same sizing logic */
+    .rulebook {
+        width: 40%;
+    }
+
+    /* scale large text */
+    .header-text {
+        font-size: 5rem;
+    }
+
+    .end-text,
+    .there {
+        font-size: 6rem;
+    }
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width:600px) {
+
+    /* background stays fixed */
+    body {
+        background-image: url(images/phonebg.png);
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+    }
+
+    /* cards stack */
+    .segment2 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* card width */
+    .taboo {
+        width: 72%;
+    }
+
+    .taboo-1{
+         width: 104%;
+    }
+    
+
+
+
+    /* rulebook */
+    .rulebook {
+        width: 75%;
+    }
+
+    /* portrait hero */
+    .header-img {
+        background: url(images/mobileviewbg.png) center/contain no-repeat;
+        height: 69vh;
+    }
+
+    /* text scaling */
+    .header-text {
+        font-size: 3rem;
+        padding: 20px;
+    }
+
+    .day1 {
+        font-size: 2rem;
+    }
+
+    .desc {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    .end-text,
+    .there {
+        font-size: 3rem;
+        text-align: center;
+        padding-left: 0;
+    }
+
+    .event-title {
+        width: 79%;
+        height: 15vh;
+        background-position: center;
+    }
+
+}
